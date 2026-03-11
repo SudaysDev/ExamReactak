@@ -1,0 +1,147 @@
+*{
+    margin: 0px;
+    font-family: sans-serif
+}
+
+
+
+.firstSect{
+    background-image: url('./Pages/images/uae-4-2048x1367\ 2.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
+
+.dzdak{
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.dzd{
+    margin-left: 270px;
+}
+
+.texted{
+    display: flex; flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+
+.classak{
+    background-image: url('./Pages/images/startup\ 3.png');
+    background-repeat: no-repeat;
+    background-position: center();
+    background-size: cover;
+
+}
+
+
+.side{
+    width: 180px;
+    text-align: center;
+}
+
+.card{
+    text-align: center;
+}
+
+
+.sect{
+  background-image: url('./Pages/images/Rectangle\ 1971.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+
+@media (max-width: 1024px){
+
+  .dzd{
+    margin-left: 40px;
+  }
+
+  .cards{
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .flexak{
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .box{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .dived{
+    width: 100%;
+  }
+
+  section{
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  img{
+    max-width: 100%;
+    height: auto;
+  }
+
+}
+
+
+@media (max-width: 768px){
+
+  body{
+    overflow-x: hidden;
+  }
+
+  .dzd{
+    margin-left: 20px;
+  }
+
+  .cards{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .flex{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .box{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .dived{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }
+
+  section{
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  img{
+    width: 100%;
+    height: auto;
+  }
+  button{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+   }
+
+}
+
